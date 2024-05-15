@@ -1,6 +1,4 @@
 
-## Supported Devices
-
 The library was tested on the next devices:
 
 **Cameras:**
