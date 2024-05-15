@@ -8,7 +8,8 @@ The library was tested on the next devices:
 - [x] M5CoreS3 (builtin Camera)
 - [x] XIAO ESP32S3 Sense Camera
 - [x] M5UnitCamS3
-- [ ] ESP32Cam AI-Thinker (untested. Help wanted)
+- [ ] ESP32Cam AI-Thinker (**Untested. Help wanted**)
+- [ ] ESP32Cam Freenove WRover (**Untested. Help wanted**)
 
 **Receivers:**
 
