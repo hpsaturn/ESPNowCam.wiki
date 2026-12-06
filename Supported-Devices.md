@@ -9,6 +9,7 @@ The library was tested on the next devices:
 - [x] XIAO ESP32S3 Sense Camera
 - [x] M5UnitCamS3
 - [x] ESP32Cam AI-Thinker
+- [x] SeeedStudio AI Vision 2 (80211tx)
 - [ ] ESP32Cam Freenove WRover (**Untested. Help wanted**)
 
 **Receivers:**
